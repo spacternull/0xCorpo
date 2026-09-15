@@ -1,4 +1,4 @@
-# cryptpatch
+# Corpo
 
 CS student. The real hours go into offensive security — red teaming, exploit development, reverse engineering.  
 Class covers what was built. I'm more interested in what breaks.
