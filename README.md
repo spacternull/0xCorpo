@@ -18,6 +18,3 @@ Class covers what was built. I'm more interested in what breaks.
 
 <img src="assets/icons/python.svg" width="24" alt="Python" title="Python"> <img src="assets/icons/c.svg" width="24" alt="C" title="C"> <img src="assets/icons/bash.svg" width="24" alt="Bash" title="Bash"> <img src="assets/icons/powershell.svg" width="24" alt="PowerShell" title="PowerShell"> <img src="assets/icons/java.svg" width="24" alt="Java" title="Java"> <img src="assets/icons/linux.svg" width="24" alt="Linux" title="Linux"> <img src="assets/icons/docker.svg" width="24" alt="Docker" title="Docker"> <img src="assets/icons/git.svg" width="24" alt="Git" title="Git"> <img src="assets/icons/vscode.svg" width="24" alt="VS Code" title="VS Code">
 
----
-
-[cryptpatch@proton.me](mailto:cryptpatch@proton.me)
